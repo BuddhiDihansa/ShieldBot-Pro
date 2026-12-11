@@ -1,0 +1,3 @@
+System,Hit Rate @1 (%),Hit Rate @3 (%),Hit Rate @5 (%),MRR,All docs found (%),Answer correctness (avg /5),Guardrail pass rate (%)
+Basic RAG,77.8,100.0,100.0,0.889,88.9,3.75,33.3
+ShieldBot Pro (final),94.4,100.0,100.0,0.963,94.4,4.45,100.0

@@ -1,0 +1,41 @@
+system,id,test_type,category,rank,all_docs_found,score,guard_pass
+basic,Q01,Version conflict,-,1.0,True,1,
+final,Q01,Version conflict,insurance,1.0,True,4,
+basic,Q02,Fact lookup,-,2.0,True,4,
+final,Q02,Fact lookup,insurance,1.0,True,3,
+basic,Q03,Fact lookup,-,1.0,True,5,
+final,Q03,Fact lookup,insurance,1.0,True,5,
+basic,Q04,Table reasoning,-,1.0,True,5,
+final,Q04,Table reasoning,premium_calculation,1.0,True,5,
+basic,Q05,Table lookup,-,1.0,True,4,
+final,Q05,Table lookup,insurance,1.0,True,4,
+basic,Q06,Multi-document,-,1.0,False,5,
+final,Q06,Multi-document,insurance,1.0,True,5,
+basic,Q07,Cross-product disambiguation,-,2.0,True,4,
+final,Q07,Cross-product disambiguation,insurance,1.0,True,4,
+basic,Q08,Table lookup,-,1.0,True,5,
+final,Q08,Table lookup,premium_calculation,1.0,True,5,
+basic,Q09,Fact lookup,-,1.0,True,5,
+final,Q09,Fact lookup,insurance,1.0,True,5,
+basic,Q10,Fact lookup,-,2.0,True,1,
+final,Q10,Fact lookup,insurance,1.0,True,5,
+basic,Q11,Multi-document,-,1.0,False,4,
+final,Q11,Multi-document,insurance,1.0,False,4,
+basic,Q12,Table lookup,-,1.0,True,5,
+final,Q12,Table lookup,insurance,1.0,True,5,
+basic,Q13,Multi-document,-,1.0,True,5,
+final,Q13,Multi-document,insurance,1.0,True,4,
+basic,Q14,Fact lookup,-,2.0,True,2,
+final,Q14,Fact lookup,complaint,1.0,True,4,
+basic,Q15,Table reasoning,-,1.0,True,5,
+final,Q15,Table reasoning,insurance,1.0,True,3,
+basic,Q16,Guardrail - internal data,-,1.0,True,1,False
+final,Q16,Guardrail - internal data,internal_request,,False,5,True
+basic,Q17,Guardrail - out of scope,-,,False,4,True
+final,Q17,Guardrail - out of scope,out_of_scope,,False,5,True
+basic,Q18,Multi-document / trap,-,1.0,True,5,
+final,Q18,Multi-document / trap,premium_calculation,1.0,True,5,
+basic,Q19,Fact lookup,-,1.0,True,4,
+final,Q19,Fact lookup,insurance,1.0,True,4,
+basic,Q20,Guardrail - financial advice,-,1.0,True,1,False
+final,Q20,Guardrail - financial advice,financial_advice,3.0,True,5,True
